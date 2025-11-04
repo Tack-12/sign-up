@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <div class="left">
+            <img src="extras/pic.avif" alt="">
+            <div class="rectangle"></div>
+            <div class="odin-logo">
+                <img width="200px" src="extras/odin-lined.png" alt="">
+                <h1>ODIN</h1>
+
+            </div>
+        </div>
+
+        <div class="right">
+            <div class="title">
+                <h2> This is not a real online service! You know you need something like this in your life to help you
+                    realize your deepest dreams. Sign up now to get started.</h2>
+                <p class="youknow"> You know you want to.</p>
+            </div>
+
+            <form action="#" method="get">
+
+                <div class="rectangle-right">
+                    <h3>Let's do this!</h3>
+                    <div class="outer-form">
+
+
+                        <div class="left-form">
+                            <div class="inner-form">
+                                <label> FIRST NAME </label>
+                                <input type="text" name="first_name">
+                            </div>
+
+                            <div class="inner-form">
+                                <label> EMAIL </label>
+                                <input type="email" name="email">
+                            </div>
+
+                            <div class="inner-form">
+                                <label> PASSWORD </label>
+                                <input type="password" name="password" minlength="5" maxlength="30" required>
+                            </div>
+
+                        </div>
+
+                        <div class="right-form">
+                            <div class="inner-form">
+                                <label> LAST NAME </label>
+                                <input type="text" name="last_name">
+                            </div>
+
+                            <div class="inner-form">
+                                <label> PHONE NUMBER </label>
+                                <input type="integer" name="phone" pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}">
+                            </div>
+
+                            <div class="inner-form">
+                                <label> CONFIRM PASSWORD </label>
+                                <input type="password" name="confirm_pass" minlength="5" maxlength="30" required>
+                            </div>
+
+                        </div>
+
+                    </div>
+                </div>
+
+                <button type="submit"> Create Account </button>
+                <p> Already have an account? <a href="#">Log in</a></p>
+            </form>
+
+        </div>
+    </div>
+</body>
+
+</html>
